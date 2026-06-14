@@ -1,0 +1,22 @@
+{
+    "volume": 1,
+    "device1": "Hoparlör (4- USB Audio Device)",
+    "device2": "Hoparlör (4- USB Audio Device)",
+    "stop_hotkey": "k",
+    "prev_hotkey": "ü",
+    "next_hotkey": ",",
+    "sounds": {
+        "halef selef .mp3": {
+            "path": "C:/Users/umutu/Downloads/halef selef .mp3",
+            "hotkey": "1"
+        },
+        "Abi kavun akide şekeri 🍈🍭 - Yapay Zırva (128k).mp3": {
+            "path": "C:/Users/umutu/Downloads/Abi kavun akide şekeri 🍈🍭 - Yapay Zırva (128k).mp3",
+            "hotkey": "3"
+        },
+        "kAhp_h00d_KLICKAUD.mp3": {
+            "path": "C:/Users/umutu/Downloads/kAhp_h00d_KLICKAUD.mp3",
+            "hotkey": null
+        }
+    }
+}

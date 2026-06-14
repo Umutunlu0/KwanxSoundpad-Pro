@@ -1,0 +1,31 @@
+====================================================
+      KWANX SOUNDPAD PRO - TAMAMEN KALDIRMA REHBERI
+====================================================
+
+Uygulamamızı denediğiniz için teşekkür ederiz! Eğer Kwanx Soundpad'i bilgisayarınızdan tamamen kaldırmak isterseniz, bu uygulamayı ve Discord için kurduğunuz ekstra sürücüyü silmek çok kolaydır.
+
+ADIM 1: KWANX SOUNDPAD'I SİLMEK
+--------------------------------------
+Kwanx Soundpad bilgisayarınıza kurulan (yüklenen) ağır bir program değildir. 
+Sadece bu klasörü (ve içindeki KwanxSoundpad.exe dosyasını) sağ tıklayıp "Sil" diyerek tamamen silebilirsiniz. Bilgisayarınızda hiçbir kalıntı bırakmaz.
+
+ADIM 2: SANAL KABLOYU (VB-CABLE) KALDIRMAK
+--------------------------------------
+Bu yazılım bir program değil, "sürücü (driver)" olduğu için bazen Programlar listesinde gözükmez. Kaldırmak için 2 kolay yol vardır:
+
+Yöntem 1 (En Kolayı):
+Kurulum yaparken indirdiğiniz "VBCABLE_Setup_x64.exe" dosyasını tekrar yönetici olarak çalıştırın. Kurulum ekranında bu kez "Remove Driver" (Sürücüyü Kaldır) butonu çıkacaktır. Ona basarak anında silebilirsiniz.
+
+Yöntem 2 (Aygıt Yöneticisinden):
+1. Windows Başlat menüsüne sağ tıklayıp "Aygıt Yöneticisi"ni (Device Manager) açın.
+2. "Ses, video ve oyun denetleyicileri" bölümünü genişletin.
+3. Listede "VB-Audio Virtual Cable"ı bulun, sağ tıklayın ve "Cihazı Kaldır" deyin. Ekrana çıkan uyarıda "Bu cihazın sürücü yazılımını sil" kutucuğunu da İŞARETLEYİP onaylayın.
+(İşlem bittikten sonra bilgisayarınızı yeniden başlatmanız önerilir.)
+
+ADIM 3: DISCORD AYARLARINI ESKİ HALİNE GETİRMEK
+--------------------------------------
+1. Discord'u açın. Sol alttaki çark (Ayarlar) ikonuna tıklayın.
+2. "Ses ve Görüntü" sekmesine girin.
+3. En üstteki "Giriş Aygıtı" (Mikrofon) yazan yeri "Default" (Varsayılan) veya kendi kullandığınız eski mikrofonunuz olarak geri değiştirin.
+
+Hepsi bu kadar! Bilgisayarınız ilk günkü temizliğine geri döndü. Tekrar görüşmek üzere!

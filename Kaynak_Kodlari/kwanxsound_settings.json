@@ -1,0 +1,16 @@
+{
+    "volume": 0.425,
+    "device1": "CABLE Input (VB-Audio Virtual Cable)",
+    "device2": "Hoparlör (Realtek(R) Audio)",
+    "stop_hotkey": "-",
+    "sounds": {
+        "halef selef .mp3": {
+            "path": "C:/Users/umutu/Downloads/halef selef .mp3",
+            "hotkey": "+"
+        },
+        "kAhp_h00d_KLICKAUD.mp3": {
+            "path": "C:/Users/umutu/Downloads/kAhp_h00d_KLICKAUD.mp3",
+            "hotkey": "*"
+        }
+    }
+}

@@ -1,0 +1,35 @@
+====================================================
+           KWANX SOUNDPAD PRO - KURULUM REHBERI
+====================================================
+
+Merhaba! Kwanx Soundpad uygulamasini kullanmaya baslamadan once, seslerin Discord'daki arkadaslariniza (veya oyundakilere) sorunsuzca gidebilmesi icin ufak bir ayar yapmaniz gerekmektedir.
+
+ADIM 1: SANAL KABLO KURULUMU (ZORUNLU)
+--------------------------------------
+Bilgisayarinizin sesi direkt olarak mikrofona aktarabilmesi icin ucretsiz bir surucu kurmaniz gerekir:
+1. Su linke gidin: https://vb-audio.com/Cable/
+2. "Windows" yazan butona tiklayip indirin.
+3. Icen cikan dosyadaki "VBCABLE_Setup_x64.exe" dosyasini yonetici olarak calistirip kurun.
+
+ADIM 2: UYGULAMA AYARLARI
+--------------------------------------
+1. "KwanxSoundpad.exe" programini calistirin.
+2. Yukaridaki "Discord Cihazi" kutusundan "CABLE Input" secenegini secin.
+3. "Senin Duyacagin Cihaz" kutusundan kendi fiziksel kulakliginizi secin.
+
+ADIM 3: DISCORD AYARLARI
+--------------------------------------
+1. Discord'u acin. Sol alttaki cark (Ayarlar) ikonuna tiklayin.
+2. "Ses ve Goruntu" sekmesine girin.
+3. En ustteki "Giris Aygiti" yazan yeri "CABLE Output" olarak degistirin.
+
+--------------------------------------
+NOT!!
+Eğer uygulama kurmak istemiyorsanız kendi mikrafonuzu ve hoparlörünüzü seçebilirsiniz. Siz konuşurken soundpad çalışır ama efekt-meme-video sesi az gelir normale
+göre.
+Eğer uygulamayı kurarsan , senin senin karşı tarafa gitmez sadece soundpaddeki ses gider yani kısacası çalmak istediğin meme-efekt-video sesi gider.
+Seçim Size kalmış.
+
+Her sey hazir! Artik uygulamadan caldiginiz tum sesler hem size, hem de Discord'a aynen iletilecektir.
+Iyi eglenceler!
+
